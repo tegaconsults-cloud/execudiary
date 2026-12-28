@@ -58,9 +58,15 @@ const navItems: NavItem[] = [
   { label: 'Reports', href: '/reports/ministry', icon: BarChart3 },
   {
     label: 'Administration',
-    href: '/admin',
     icon: Settings,
     permission: 'admin.access',
+    children: [
+      { label: 'Overview', href: '/admin' },
+      { label: 'User management', href: '/admin/users' },
+      { label: 'Roles & permissions', href: '/admin/roles' },
+      { label: 'Audit logs', href: '/admin/audit' },
+      { label: 'System settings', href: '/admin/settings' },
+    ],
   },
 ];
 
